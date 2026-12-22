@@ -1,8 +1,9 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")"
-swift build -c release
-BIN_DIR="$(swift build -c release --show-bin-path)"
+mkdir -p .build/ModuleCache
+swiftc -parse-as-library -O -target "$(uname -m)-apple-macos13.0" -module-cache-path .build/ModuleCache Renamer.swift App.swift -o .build/KlasorAdi
+BIN_DIR=".build"
 APP="dist/Klasör Adı.app"
 mkdir -p "$APP/Contents/MacOS"
 cp "$BIN_DIR/KlasorAdi" "$APP/Contents/MacOS/KlasorAdi"

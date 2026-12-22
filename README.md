@@ -5,6 +5,10 @@ macOS için AppKit uygulaması. Bir klasördeki dosyaların adlarını klasörü
 Örnek: `Tatil/a.jpg` → `Tatil/Tatil_001.jpg`, `Tatil/b.png` → `Tatil/Tatil_002.png`.
 Tek dosya varsa numara eklenmez: `Tatil/a.jpg` → `Tatil/Tatil.jpg`.
 
+## Hazır uygulama
+
+[Apple Silicon Mac uygulamasını indir](https://github.com/rosenhomee/klasor-adi/raw/refs/heads/main/Klasor-Adi-macOS.zip). ZIP dosyasını açıp uygulamayı çalıştırın. Intel Mac için aşağıdaki betikle derleyin. İndirilen sürüm Apple noter onayı içermez.
+
 ## Kullanım
 
 1. Uygulamayı açın ve **Klasör Seç…** düğmesine basın.
